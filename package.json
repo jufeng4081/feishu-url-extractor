@@ -1,0 +1,21 @@
+{
+  "name": "feishu-url-extractor",
+  "version": "1.0.0",
+  "description": "URL链接智能提取/清洗/解析 — 从文本中提取所有链接、清除追踪参数、解析URL结构",
+  "main": "index.js",
+  "scripts": {
+    "start": "block-basekit-cli start:field",
+    "build": "block-basekit-cli build:field",
+    "pack": "block-basekit-cli pack:field",
+    "dev": "block-basekit-cli dev:field"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@lark-opdev/block-basekit-cli": "1.0.5",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@lark-opdev/block-basekit-server-api": "1.0.6"
+  }
+}

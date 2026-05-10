@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <defs>
+    <linearGradient id="header" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1a73e8"/>
+      <stop offset="100%" style="stop-color:#4285f4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" rx="8" fill="#f5f5f5"/>
+  <!-- 标题栏 -->
+  <rect width="600" height="40" rx="8" fill="url(#header)"/>
+  <text x="20" y="27" fill="white" font-size="16" font-weight="bold" font-family="Arial">URL链接智能提取 — 配置面板</text>
+  <!-- 配置表单 -->
+  <rect x="20" y="55" width="560" height="330" rx="6" fill="white" stroke="#ddd" stroke-width="1"/>
+  <!-- 操作模式 -->
+  <text x="40" y="85" fill="#333" font-size="13" font-weight="bold" font-family="Arial">操作模式</text>
+  <rect x="40" y="93" width="160" height="28" rx="14" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="120" y="112" text-anchor="middle" fill="#1a73e8" font-size="12" font-family="Arial">提取URL（免费）</text>
+  <rect x="210" y="93" width="140" height="28" rx="14" fill="#f5f5f5" stroke="#ccc" stroke-width="1"/>
+  <text x="280" y="112" text-anchor="middle" fill="#666" font-size="12" font-family="Arial">URL清洗（Pro）</text>
+  <rect x="360" y="93" width="140" height="28" rx="14" fill="#f5f5f5" stroke="#ccc" stroke-width="1"/>
+  <text x="430" y="112" text-anchor="middle" fill="#666" font-size="12" font-family="Arial">URL解析（Pro）</text>
+  <!-- 源字段 -->
+  <text x="40" y="145" fill="#333" font-size="13" font-weight="bold" font-family="Arial">源文本字段</text>
+  <rect x="40" y="153" width="200" height="32" rx="4" fill="#fafafa" stroke="#ddd" stroke-width="1"/>
+  <text x="50" y="174" fill="#333" font-size="13" font-family="Arial">用户反馈内容</text>
+  <polygon points="228,165 238,165 233,173" fill="#666"/>
+  <!-- 输出格式 -->
+  <text x="40" y="205" fill="#333" font-size="13" font-weight="bold" font-family="Arial">输出格式</text>
+  <rect x="40" y="213" width="110" height="28" rx="14" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.5"/>
+  <text x="95" y="232" text-anchor="middle" fill="#1a73e8" font-size="12" font-family="Arial">逐行列</text>
+  <rect x="160" y="213" width="100" height="28" rx="14" fill="#f5f5f5" stroke="#ccc" stroke-width="1"/>
+  <text x="210" y="232" text-anchor="middle" fill="#666" font-size="12" font-family="Arial">逗号分隔</text>
+  <rect x="270" y="213" width="110" height="28" rx="14" fill="#f5f5f5" stroke="#ccc" stroke-width="1"/>
+  <text x="325" y="232" text-anchor="middle" fill="#666" font-size="12" font-family="Arial">仅统计数量</text>
+  <!-- 去重 -->
+  <text x="40" y="275" fill="#333" font-size="13" font-weight="bold" font-family="Arial">去重</text>
+  <rect x="40" y="283" width="70" height="26" rx="13" fill="#34a853"/>
+  <circle cx="98" cy="296" r="10" fill="white"/>
+  <text x="125" y="300" fill="#34a853" font-size="12" font-weight="bold" font-family="Arial">已开启</text>
+  <!-- 分隔线 -->
+  <line x1="40" y1="325" x2="560" y2="325" stroke="#eee" stroke-width="1"/>
+  <!-- 底部提示 -->
+  <text x="40" y="350" fill="#999" font-size="12" font-family="Arial">💡 免费版支持URL提取、多格式输出、去重功能</text>
+  <text x="40" y="370" fill="#999" font-size="12" font-family="Arial">⚡ 纯本地处理，无需网络请求，数据安全</text>
+</svg>

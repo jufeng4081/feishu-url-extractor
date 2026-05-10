@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+  <defs>
+    <linearGradient id="hdr" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1a73e8"/>
+      <stop offset="100%" style="stop-color:#4285f4"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" rx="8" fill="#f5f5f5"/>
+  <rect width="600" height="40" rx="8" fill="url(#hdr)"/>
+  <text x="20" y="27" fill="white" font-size="16" font-weight="bold" font-family="Arial">🔗 URL提取演示 — 从文本中提取链接</text>
+  <!-- 输入区域 -->
+  <rect x="20" y="55" width="560" height="120" rx="6" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="35" y="75" fill="#666" font-size="11" font-family="Arial">输入文本：</text>
+  <rect x="35" y="85" width="530" height="80" rx="4" fill="#fafafa" stroke="#eee" stroke-width="1"/>
+  <text x="45" y="105" fill="#555" font-size="12" font-family="Arial">欢迎访问我们官网 https://example.com 了解更多</text>
+  <text x="45" y="123" fill="#555" font-size="12" font-family="Arial">也可以关注博客 www.blog.example.com/articles/2024</text>
+  <text x="45" y="141" fill="#555" font-size="12" font-family="Arial">更多资源请查看 https://docs.example.com/guide</text>
+  <!-- 箭头 -->
+  <text x="290" y="195" text-anchor="middle" fill="#1a73e8" font-size="24" font-family="Arial">⬇</text>
+  <!-- 输出区域 -->
+  <rect x="20" y="210" width="560" height="195" rx="6" fill="white" stroke="#ddd" stroke-width="1"/>
+  <text x="35" y="230" fill="#666" font-size="11" font-family="Arial">输出结果（逐行列表）：</text>
+  <rect x="35" y="240" width="530" height="155" rx="4" fill="#fafafa" stroke="#eee" stroke-width="1"/>
+  <text x="45" y="262" fill="#34a853" font-size="13" font-family="monospace">1. https://example.com</text>
+  <text x="45" y="282" fill="#34a853" font-size="13" font-family="monospace">2. https://www.blog.example.com/articles/2024</text>
+  <text x="45" y="302" fill="#34a853" font-size="13" font-family="monospace">3. https://docs.example.com/guide</text>
+  <line x1="45" y1="315" x2="545" y2="315" stroke="#eee" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="45" y="335" fill="#999" font-size="12" font-family="Arial">共找到 3 个URL链接</text>
+</svg>
